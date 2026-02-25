@@ -1,0 +1,218 @@
+{
+  "_links": {
+    "self": {
+      "href": "https://jouwdomein.akeneo.com/api/rest/v1/products?page=1&limit=10"
+    },
+    "first": {
+      "href": "https://jouwdomein.akeneo.com/api/rest/v1/products?page=1&limit=10"
+    },
+    "next": {
+      "href": "https://jouwdomein.akeneo.com/api/rest/v1/products?page=2&limit=10"
+    }
+  },
+  "current_page": 1,
+  "_embedded": {
+    "items": [
+      {
+        "identifier": "TSHIRT_001",
+        "family": "clothing",
+        "categories": ["men", "tshirts"],
+        "enabled": true,
+        "values": {
+          "sku": [{ "locale": null, "scope": null, "data": "TSHIRT_001" }],
+          "name": [{ "locale": "en_US", "scope": "ecommerce", "data": "Classic White T-Shirt" }],
+          "description": [{
+            "locale": "en_US",
+            "scope": "ecommerce",
+            "data": "A high-quality cotton white t-shirt with a regular fit. Soft fabric and durable stitching make it perfect for everyday wear."
+          }],
+          "price": [{
+            "locale": null,
+            "scope": "ecommerce",
+            "data": [{ "amount": "19.99", "currency": "EUR" }]
+          }]
+        }
+      },
+      {
+        "identifier": "TSHIRT_002",
+        "family": "clothing",
+        "categories": ["women", "tshirts"],
+        "enabled": true,
+        "values": {
+          "sku": [{ "locale": null, "scope": null, "data": "TSHIRT_002" }],
+          "name": [{ "locale": "en_US", "scope": "ecommerce", "data": "V-Neck Black Tee" }],
+          "description": [{
+            "locale": "en_US",
+            "scope": "ecommerce",
+            "data": "Elegant black V-neck t-shirt designed for comfort and style. Made from breathable organic cotton."
+          }],
+          "price": [{
+            "locale": null,
+            "scope": "ecommerce",
+            "data": [{ "amount": "21.99", "currency": "EUR" }]
+          }]
+        }
+      },
+      {
+        "identifier": "HOODIE_003",
+        "family": "clothing",
+        "categories": ["men", "hoodies"],
+        "enabled": true,
+        "values": {
+          "sku": [{ "locale": null, "scope": null, "data": "HOODIE_003" }],
+          "name": [{ "locale": "en_US", "scope": "ecommerce", "data": "Grey Zip Hoodie" }],
+          "description": [{
+            "locale": "en_US",
+            "scope": "ecommerce",
+            "data": "Warm and comfortable zip hoodie with brushed interior lining. Ideal for colder days."
+          }],
+          "price": [{
+            "locale": null,
+            "scope": "ecommerce",
+            "data": [{ "amount": "49.95", "currency": "EUR" }]
+          }]
+        }
+      },
+      {
+        "identifier": "JEANS_004",
+        "family": "clothing",
+        "categories": ["men", "jeans"],
+        "enabled": true,
+        "values": {
+          "sku": [{ "locale": null, "scope": null, "data": "JEANS_004" }],
+          "name": [{ "locale": "en_US", "scope": "ecommerce", "data": "Slim Fit Blue Jeans" }],
+          "description": [{
+            "locale": "en_US",
+            "scope": "ecommerce",
+            "data": "Modern slim fit jeans with stretch fabric for maximum comfort and flexibility."
+          }],
+          "price": [{
+            "locale": null,
+            "scope": "ecommerce",
+            "data": [{ "amount": "59.99", "currency": "EUR" }]
+          }]
+        }
+      },
+      {
+        "identifier": "DRESS_005",
+        "family": "clothing",
+        "categories": ["women", "dresses"],
+        "enabled": true,
+        "values": {
+          "sku": [{ "locale": null, "scope": null, "data": "DRESS_005" }],
+          "name": [{ "locale": "en_US", "scope": "ecommerce", "data": "Summer Floral Dress" }],
+          "description": [{
+            "locale": "en_US",
+            "scope": "ecommerce",
+            "data": "Lightweight floral dress perfect for summer occasions. Flowy fabric with a flattering silhouette."
+          }],
+          "price": [{
+            "locale": null,
+            "scope": "ecommerce",
+            "data": [{ "amount": "39.99", "currency": "EUR" }]
+          }]
+        }
+      },
+      {
+        "identifier": "SNEAKER_006",
+        "family": "footwear",
+        "categories": ["men", "shoes"],
+        "enabled": true,
+        "values": {
+          "sku": [{ "locale": null, "scope": null, "data": "SNEAKER_006" }],
+          "name": [{ "locale": "en_US", "scope": "ecommerce", "data": "White Running Sneakers" }],
+          "description": [{
+            "locale": "en_US",
+            "scope": "ecommerce",
+            "data": "Comfortable lightweight sneakers designed for running and casual wear."
+          }],
+          "price": [{
+            "locale": null,
+            "scope": "ecommerce",
+            "data": [{ "amount": "69.99", "currency": "EUR" }]
+          }]
+        }
+      },
+      {
+        "identifier": "BAG_007",
+        "family": "accessories",
+        "categories": ["bags"],
+        "enabled": true,
+        "values": {
+          "sku": [{ "locale": null, "scope": null, "data": "BAG_007" }],
+          "name": [{ "locale": "en_US", "scope": "ecommerce", "data": "Leather Shoulder Bag" }],
+          "description": [{
+            "locale": "en_US",
+            "scope": "ecommerce",
+            "data": "Premium leather shoulder bag with adjustable strap and multiple compartments."
+          }],
+          "price": [{
+            "locale": null,
+            "scope": "ecommerce",
+            "data": [{ "amount": "89.00", "currency": "EUR" }]
+          }]
+        }
+      },
+      {
+        "identifier": "WATCH_008",
+        "family": "accessories",
+        "categories": ["watches"],
+        "enabled": true,
+        "values": {
+          "sku": [{ "locale": null, "scope": null, "data": "WATCH_008" }],
+          "name": [{ "locale": "en_US", "scope": "ecommerce", "data": "Minimalist Silver Watch" }],
+          "description": [{
+            "locale": "en_US",
+            "scope": "ecommerce",
+            "data": "Elegant silver wristwatch with stainless steel strap and water-resistant design."
+          }],
+          "price": [{
+            "locale": null,
+            "scope": "ecommerce",
+            "data": [{ "amount": "129.99", "currency": "EUR" }]
+          }]
+        }
+      },
+      {
+        "identifier": "CAP_009",
+        "family": "accessories",
+        "categories": ["hats"],
+        "enabled": true,
+        "values": {
+          "sku": [{ "locale": null, "scope": null, "data": "CAP_009" }],
+          "name": [{ "locale": "en_US", "scope": "ecommerce", "data": "Black Baseball Cap" }],
+          "description": [{
+            "locale": "en_US",
+            "scope": "ecommerce",
+            "data": "Classic black baseball cap with adjustable strap and embroidered logo."
+          }],
+          "price": [{
+            "locale": null,
+            "scope": "ecommerce",
+            "data": [{ "amount": "14.99", "currency": "EUR" }]
+          }]
+        }
+      },
+      {
+        "identifier": "JACKET_010",
+        "family": "clothing",
+        "categories": ["men", "jackets"],
+        "enabled": true,
+        "values": {
+          "sku": [{ "locale": null, "scope": null, "data": "JACKET_010" }],
+          "name": [{ "locale": "en_US", "scope": "ecommerce", "data": "Winter Parka Jacket" }],
+          "description": [{
+            "locale": "en_US",
+            "scope": "ecommerce",
+            "data": "Insulated winter parka jacket designed for extreme cold weather conditions. Waterproof outer shell."
+          }],
+          "price": [{
+            "locale": null,
+            "scope": "ecommerce",
+            "data": [{ "amount": "149.99", "currency": "EUR" }]
+          }]
+        }
+      }
+    ]
+  }
+}
